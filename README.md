@@ -1,14 +1,8 @@
 # SolarAtlas – Tanger-Tétouan-Al Hoceima
 
-Potentiel solaire réel des 146 communes de la région Tanger-Tétouan-Al Hoceima (2015-2024), séparation des pertes dues aux nuages et aux aérosols, et indice de priorité croisé avec les besoins des ménages (HCP, RGPH 2024).
+Potentiel solaire réel des 146 communes de la région Tanger-Tétouan-Al Hoceima (2015-2024), indice de priorité croisé avec les besoins des ménages (HCP, RGPH 2024).
 
 Datathon Data-Territoires 2026 (HCP, FST Tanger), thème 03 « Ressources naturelles et risques climatiques ».
-
-**Équipe SolarAtlas** : Abdelali Abdessadak, Chaimae Taib, Youssra Salih. Encadrant : Pr Hicham Ghennioui (FST Fès, USMBA).
-
-**Atlas interactif en ligne : https://abdelaliabdessadak.github.io/SolarAtlas/**
-
-Rapport : [`docs/SolarAtlas_Rapport.pdf`](docs/SolarAtlas_Rapport.pdf) · Présentation : [`docs/SolarAtlas_Presentation.pdf`](docs/SolarAtlas_Presentation.pdf) · Fiches action : [`docs/SolarAtlas_Fiches_action.pdf`](docs/SolarAtlas_Fiches_action.pdf)
 
 ## Résultats clés
 
@@ -19,7 +13,6 @@ Rapport : [`docs/SolarAtlas_Rapport.pdf`](docs/SolarAtlas_Rapport.pdf) · Prése
 - Levier technique : 110 communes standard, 29 stockage renforcé, 10 nettoyage renforcé (3 cumulent les deux).
 
 ## Contenu
-
 `SolarAtlas_atlas_interactif.html` : l'atlas complet (carte, fiche par commune, classement, dimensionnement du pompage). Il s'ouvre d'un double-clic, sans connexion internet. Le dictionnaire des données est dans [`data/DICTIONNAIRE.md`](data/DICTIONNAIRE.md).
 
 
@@ -53,10 +46,6 @@ outputs/
   tables/sensibilite_aerosols_2024.csv            test de sensibilité
   maps/                                           cartes PNG
   figures/validation_sites_2024.png               figure de validation
-docs/
-  SolarAtlas_Rapport.pdf                          rapport
-  SolarAtlas_Presentation.pdf                     support de présentation
-  SolarAtlas_Fiches_action.pdf                    fiches action des 9 communes prioritaires
 requirements.txt
 ```
 
@@ -77,10 +66,10 @@ Comptes nécessaires :
 Depuis la racine du projet :
 
 ```
-python scripts/02b_download_cams_rapide.py     (ou 02 ; plusieurs heures, relançable)
+python scripts/02b_download_cams_rapide.py     
 python scripts/03_aggregate_cams.py
-python scripts/04_aod_maiac_communes.py        (environ 30 min)
-python scripts/05_decomposition_pertes.py      (20 à 40 min)
+python scripts/04_aod_maiac_communes.py       
+python scripts/05_decomposition_pertes.py      
 python scripts/06_indice_priorite.py
 python scripts/07_dimensionnement_pompage.py
 ```
@@ -88,13 +77,6 @@ python scripts/07_dimensionnement_pompage.py
 Le script 02b a besoin de `data/processed/communes_points.csv`, créé au démarrage du script 02 (lancer 02 quelques secondes puis l'arrêter suffit).
 
 Validation et sensibilité, indépendantes du reste : `05b_validation_sites.py`, puis `05c_sensibilite.py`.
-
-## Méthode en bref
-
-- Ciel réel G et ciel clair Gcs : CAMS. Ciel pur G0 = Gcs / T, où T est la transmission des aérosols calculée chaque mois avec le modèle de Bird (pvlib, pas de 10 min), AOD et vapeur d'eau MAIAC, Ångström 0,45.
-- Perte aérosols = (G0 − Gcs) / G0 ; perte nuages = (Gcs − G) / G0.
-- Indice = 30 % solaire + 70 % besoins (sans eau courante 35 %, part rurale 25 %, bois de cuisson 20 %, distance à la route 20 %), indicateurs normalisés min-max.
-- Levier : stockage si nuages ≥ moyenne + 1 point ; nettoyage si aérosols ≥ moyenne + 0,5 point.
 
 ## Pour une autre région
 
