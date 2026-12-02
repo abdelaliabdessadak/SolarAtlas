@@ -92,6 +92,8 @@ Copernicus CAMS Radiation Service ; NASA MODIS MAIAC MCD19A2 ; HCP, RGPH 2024 ; 
 
 Les séries CAMS brutes (1 460 fichiers) ne sont pas versionnées : elles se régénèrent avec le script 02b.
 
-## Licence
+## Droits
 
-Code sous licence MIT. Les données restent soumises aux conditions de leurs producteurs (Copernicus, NASA, HCP, GADM).
+© 2026 Équipe SolarAtlas. Tous droits réservés.
+
+Code et résultats déposés dans le cadre du Datathon Data-Territoires 2026. Toute réutilisation, modification ou diffusion nécessite l'accord écrit des auteurs. Les données sources restent soumises aux conditions de leurs producteurs (Copernicus, NASA, HCP, GADM).
