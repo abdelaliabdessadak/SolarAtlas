@@ -1,0 +1,10 @@
+﻿rang,code,commune,province,levier_technique,pop_sans_eau,menages_sans_eau,mois_dim,ghi_jour_dim,ghi_jour_moyen,eau_m3_j_central,pv_kwc_bas,pv_kwc_central,pv_kwc_haut,panneaux_central,wc_par_menage_central,reservoir_m3_central,marge_ete_pct
+1,10510909,Bni Bouchibet,Province d'Al Hoceima,Standard,8169.55,1674.44,12,2.73,5.31,163.39,15.29,30.59,101.95,77,18.27,163.39,94.57
+2,10511311,Chakrane,Province d'Al Hoceima,Standard,3290.0,773.0,12,3.05,5.65,65.8,5.51,11.02,36.72,28,14.25,65.8,85.0
+3,10510707,Bni Bchir,Province d'Al Hoceima,Standard,5384.8,1074.77,12,2.99,5.69,107.7,9.2,18.39,61.3,46,17.11,107.7,90.29
+4,10510721,Sidi Bouzineb,Province d'Al Hoceima,Standard,2736.71,593.81,12,2.92,5.61,54.73,4.8,9.59,31.97,24,16.15,54.73,92.28
+6,10510703,Bni Ahmed Imoukzan,Province d'Al Hoceima,Standard,7511.78,1602.45,12,2.88,5.51,150.24,13.32,26.63,88.78,67,16.62,150.24,91.04
+7,10510901,Abdelghaya Souahel,Province d'Al Hoceima,Standard,24239.52,5114.75,12,2.78,5.38,484.79,44.58,89.15,297.17,223,17.43,484.79,93.71
+8,10510915,Ketama,Province d'Al Hoceima,Stockage renforcé (nuages),16554.5,3669.41,12,2.84,5.52,331.09,29.77,59.53,198.45,149,16.22,662.18,94.18
+9,11510919,Ouaouzgane,Province de Chefchaouen,Standard,12446.85,2701.72,12,2.93,5.4,248.94,21.71,43.43,144.76,109,16.07,248.94,84.46
+10,10510923,Taghzout,Province d'Al Hoceima,Standard,4111.88,992.01,12,2.8,5.44,82.24,7.5,15.0,49.99,38,15.12,82.24,94.29

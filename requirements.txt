@@ -1,0 +1,9 @@
+pandas
+numpy
+openpyxl
+geopandas
+pvlib
+cdsapi
+earthengine-api
+matplotlib
+folium

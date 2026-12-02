@@ -1,0 +1,21 @@
+site,scenario,perte_aer_bird_pct,perte_aer_solis_pct,perte_nuages_pct
+Tanger (littoral atlantique),reference,5.02,9.36,11.64
+Tanger (littoral atlantique),angstrom_0.30,4.9,9.71,11.66
+Tanger (littoral atlantique),angstrom_0.80,5.32,8.6,11.61
+Tanger (littoral atlantique),aod_bas,3.04,4.83,11.89
+Tanger (littoral atlantique),aod_haut,6.65,13.86,11.44
+Al Hoceima (littoral méditerranéen),reference,5.31,10.27,9.74
+Al Hoceima (littoral méditerranéen),angstrom_0.30,5.19,10.65,9.76
+Al Hoceima (littoral méditerranéen),angstrom_0.80,5.62,9.43,9.71
+Al Hoceima (littoral méditerranéen),aod_bas,3.33,5.62,9.95
+Al Hoceima (littoral méditerranéen),aod_haut,6.95,14.87,9.57
+Chefchaouen (montagne du Rif),reference,4.3,7.33,13.06
+Chefchaouen (montagne du Rif),angstrom_0.30,4.2,7.6,13.07
+Chefchaouen (montagne du Rif),angstrom_0.80,4.56,6.73,13.02
+Chefchaouen (montagne du Rif),aod_bas,2.19,3.18,13.34
+Chefchaouen (montagne du Rif),aod_haut,5.99,11.51,12.83
+Ksar El Kébir (plaine intérieure),reference,4.44,8.01,12.65
+Ksar El Kébir (plaine intérieure),angstrom_0.30,4.33,8.31,12.66
+Ksar El Kébir (plaine intérieure),angstrom_0.80,4.71,7.35,12.61
+Ksar El Kébir (plaine intérieure),aod_bas,2.4,3.72,12.92
+Ksar El Kébir (plaine intérieure),aod_haut,6.09,12.31,12.43

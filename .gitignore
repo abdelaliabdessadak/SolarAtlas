@@ -1,0 +1,11 @@
+# environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# séries CAMS brutes (1 460 fichiers, régénérées par le script 02b)
+data/raw/satellite/cams/
+
+# identifiants personnels
+.cdsapirc
+*.json.key
